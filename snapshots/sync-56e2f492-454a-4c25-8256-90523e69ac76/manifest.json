@@ -1,0 +1,36 @@
+{
+  "id": "sync-56e2f492-454a-4c25-8256-90523e69ac76",
+  "createdAt": "2026-12-08T11:51:42.513Z",
+  "manifest": {
+    "schemaVersion": 1,
+    "dshVersion": "0.2.0-rc.2",
+    "platform": "win32",
+    "sectionIds": [
+      "settings",
+      "ui",
+      "providers",
+      "plugins",
+      "prompts",
+      "skills",
+      "agentPresets",
+      "agentInstructions",
+      "self"
+    ],
+    "containsSecrets": false,
+    "transport": "git",
+    "sourceHome": "C:\\Users\\Administrator\\.dsh",
+    "deviceId": "070099ea-d2b9-4ba5-a977-a0b1fcfeb724",
+    "deviceName": "DESKTOP-2N9AG4K"
+  },
+  "sectionHashes": {
+    "settings": "044249c7848ba12caf157a57ab39bacfd310b690d8ccce6ea8a5c27669629ab5",
+    "ui": "80978e7be56d94ff304f33196edab63d0a88159963ec4e66165754366dafa856",
+    "providers": "295438ee470955bd3f5a394113aaf9136378b78a4b0ae06e3fe315b666ab1cfb",
+    "plugins": "9e99c5160655938b1b1f4ea4030cda53d71a5ccd0e9ddde3632f2af61fd3074e",
+    "prompts": "23d05fd89e9e61985416d8fb3dfc30e5aae4298aa4f684f2a0391b49d70e8cfd",
+    "skills": "2fe09dfb1ef1f6216d00cf7c1a1e3380349f61fe0ea40c3ea8dcb76e9d670eea",
+    "agentPresets": "2fe235e2863d40bada3a92f2ef09557e20ac4637ea1abe7c2cb2250c7936a414",
+    "agentInstructions": "2fe09dfb1ef1f6216d00cf7c1a1e3380349f61fe0ea40c3ea8dcb76e9d670eea",
+    "self": "00b4b39de51ef59de85139525af5c3a1b6886f6e6a8b5de82586dbbba355e742"
+  }
+}
